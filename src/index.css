@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --bg-page: #e5e7eb;
+    --bg-card: #ffffff;
+    --bg-subtle: #f4f4f5;
+    --text-primary: #111111;
+    --text-secondary: #52525b;
+    --text-muted: #71717a;
+    --border-subtle: #e4e4e7;
+    --border-strong: #d4d4d8;
+    --accent-charcoal: #18181b;
+    --accent-charcoal-hover: #27272a;
+  }
+
+  html,
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+      sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+
+  /* Consistent accessible keyboard focus ring */
+  *:focus-visible {
+    outline: 2px solid #18181b;
+    outline-offset: 2px;
+  }
+}
+
+.card-surface {
+  background-color: #ffffff;
+  border: 1px solid #e4e4e7;
+  box-shadow:
+    0 1px 2px rgba(17, 17, 17, 0.04),
+    0 6px 20px rgba(17, 17, 17, 0.03);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
